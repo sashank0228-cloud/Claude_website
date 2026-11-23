@@ -1,6 +1,14 @@
 {
-  "lastChecked": "2026-11-16T19:23:51.364Z",
+  "lastChecked": "2026-11-23T20:58:44.654Z",
   "updates": [
+    {
+      "id": "ipo-close",
+      "date": "2026-11-20",
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+      "summary": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
+      "badge": "News",
+      "link": "https://www.anthropic.com/news/ipo-close"
+    },
     {
       "id": "roadshow-launch",
       "date": "2026-11-10",
@@ -72,14 +80,6 @@
       "summary": "Anthropic opens its fifth Asia-Pacific office in Singapore and signs an MOU with the government on AI safety, evaluation, and responsible adoption.",
       "badge": "News",
       "link": "https://www.anthropic.com/news/singapore-office-opening"
-    },
-    {
-      "id": "cyber-verification-program",
-      "date": "2026-10-06",
-      "title": "Expanding the Cyber Verification Program",
-      "summary": "We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.",
-      "badge": "News",
-      "link": "https://www.anthropic.com/news/cyber-verification-program"
     }
   ]
 }
