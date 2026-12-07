@@ -1,6 +1,30 @@
 {
-  "lastChecked": "2026-11-30T22:08:30.039Z",
+  "lastChecked": "2026-12-07T22:37:26.702Z",
   "updates": [
+    {
+      "id": "joint-statement-cryptography",
+      "date": "2026-12-05",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+      "badge": "News",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "id": "joint-statement-post-quantum-cryptography",
+      "date": "2026-12-02",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+      "badge": "News",
+      "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
+    {
+      "id": "security",
+      "date": "2026-12-07",
+      "title": "Security",
+      "summary": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+      "badge": "News",
+      "link": "https://www.anthropic.com/news/security"
+    },
     {
       "id": "ipo-close",
       "date": "2026-11-20",
@@ -56,30 +80,6 @@
       "summary": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
       "badge": "News",
       "link": "https://www.anthropic.com/news/public-benefit-fund"
-    },
-    {
-      "id": "an-update-on-independent-evaluators",
-      "date": "2026-10-15",
-      "title": "Anthropic update on independent evaluators",
-      "summary": "Anthropic announces updates to embedding independent evaluators",
-      "badge": "Feature",
-      "link": "https://www.anthropic.com/news/an-update-on-independent-evaluators"
-    },
-    {
-      "id": "2026-us-midterms",
-      "date": "2026-10-14",
-      "title": "Preparing for the 2026 US midterms",
-      "summary": "Earlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.",
-      "badge": "News",
-      "link": "https://www.anthropic.com/news/2026-us-midterms"
-    },
-    {
-      "id": "singapore-office-opening",
-      "date": "2026-10-14",
-      "title": "Singapore office and government MOU",
-      "summary": "Anthropic opens its fifth Asia-Pacific office in Singapore and signs an MOU with the government on AI safety, evaluation, and responsible adoption.",
-      "badge": "News",
-      "link": "https://www.anthropic.com/news/singapore-office-opening"
     }
   ]
 }
